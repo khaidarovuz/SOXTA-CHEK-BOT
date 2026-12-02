@@ -13,7 +13,7 @@ import re
 import pytz
 
 # Configuration
-API_TOKEN = 'BOT_TOKEN'
+API_TOKEN = '9099770809:AAGMVmowiXtjBvs8725NFog8SRMYAzccAww'
 VIP_FILE = 'vip_users.json'
 STATS_FILE = 'user_stats.json'
 ADMIN_IDS = [8768894362]
