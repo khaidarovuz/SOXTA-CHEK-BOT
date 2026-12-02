@@ -16,7 +16,7 @@ import pytz
 API_TOKEN = 'BOT_TOKEN'
 VIP_FILE = 'vip_users.json'
 STATS_FILE = 'user_stats.json'
-ADMIN_IDS = [ADMIN_ID_YOZILADI]
+ADMIN_IDS = [8768894362]
 MAX_DAILY_CHECKS = 5  # Maximum checks per day for regular users
 
 # Setup logging
